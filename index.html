@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolivia y sus Departamentos</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* MENU */
+nav{
+    background:#023e8a;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav a{
+    color:white;
+    padding:15px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#00b4d8;
+}
+
+/* SECCIONES */
+.page{
+    display:none;
+    padding:20px;
+    text-align:center;
+    animation:fade 0.5s;
+}
+
+.active{
+    display:block;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* GALERIA */
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.galeria img{
+    width:100%;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.1);
+}
+
+/* BOTON VOLVER */
+.volver{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#0077b6;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.volver:hover{
+    background:#023e8a;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🇧🇴 Bolivia y sus 9 Departamentos</h1>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#lapaz">La Paz</a>
+<a href="#santacruz">Santa Cruz</a>
+<a href="#cochabamba">Cochabamba</a>
+<a href="#chuquisaca">Chuquisaca</a>
+<a href="#potosi">Potosí</a>
+<a href="#oruro">Oruro</a>
+<a href="#tarija">Tarija</a>
+<a href="#beni">Beni</a>
+<a href="#pando">Pando</a>
+</nav>
+
+<!-- INICIO -->
+<div id="inicio" class="page active">
+<h2>Bienvenido</h2>
+<p>Selecciona un departamento para ver su información e imágenes.</p>
+</div>
+
+<!-- LA PAZ -->
+<div id="lapaz" class="page">
+<h2>La Paz</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/La_Paz_Bolivia.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Teleferico_La_Paz.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Illimani.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- SANTA CRUZ -->
+<div id="santacruz" class="page">
+<h2>Santa Cruz</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Santa_Cruz_Bolivia.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Plaza_24_de_Septiembre.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Bioparque_Santa_Cruz.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- COCHABAMBA -->
+<div id="cochabamba" class="page">
+<h2>Cochabamba</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cochabamba.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Cristo_de_la_Concordia.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Laguna_Alalay.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- CHUQUISACA -->
+<div id="chuquisaca" class="page">
+<h2>Chuquisaca</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Sucre_Bolivia.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Casa_de_la_Libertad.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Parque_Cretacico.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- POTOSI -->
+<div id="potosi" class="page">
+<h2>Potosí</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Potosi.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Cerro_Rico.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Salar_de_Uyuni.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- ORURO -->
+<div id="oruro" class="page">
+<h2>Oruro</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Oruro.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Carnaval_de_Oruro.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Santuario_del_Socavon.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- TARIJA -->
+<div id="tarija" class="page">
+<h2>Tarija</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Tarija.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Vinedos_Tarija.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Rio_Tarija.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- BENI -->
+<div id="beni" class="page">
+<h2>Beni</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Trinidad_Beni.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Llanos_de_Moxos.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Rio_Mamore.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<!-- PANDO -->
+<div id="pando" class="page">
+<h2>Pando</h2>
+<div class="galeria">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cobija_Pando.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Amazonia_Bolivia.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Rio_Acre.jpg">
+</div>
+<a href="#inicio" class="volver">Volver</a>
+</div>
+
+<script>
+// navegación tipo páginas reales
+function mostrarPagina(){
+    let hash = window.location.hash.substring(1);
+
+    if(hash === "") hash = "inicio";
+
+    document.querySelectorAll(".page").forEach(p=>{
+        p.classList.remove("active");
+    });
+
+    let pagina = document.getElementById(hash);
+    if(pagina){
+        pagina.classList.add("active");
+    }
+}
+
+window.addEventListener("hashchange", mostrarPagina);
+window.addEventListener("load", mostrarPagina);
+</script>
+
+</body>
+</html>
